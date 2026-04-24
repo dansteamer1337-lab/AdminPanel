@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "Welcome";
+}
+
+<div class="container mt-5">
+    <div class="text-center">
+        <h1 class="display-4">Welcome!</h1>
+        <p>Please login or register</p>
+        
+        <div class="mt-4">
+            <a asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg">Login</a>
+            <a asp-controller="Account" asp-action="Register" class="btn btn-success btn-lg">Register</a>
+        </div>
+    </div>
+</div>
